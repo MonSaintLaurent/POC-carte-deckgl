@@ -43,4 +43,4 @@ le projet utilise Vite pour le développement. Voici les étapes pour, et à uti
 **Remarque :**  
 Assurez-vous que le nom du fichier dans le dossier `public` correspond exactement à celui utilisé dans la fonction `fetch`.
 
-Il est important de noter que la Preuve de Concept (POC) ici présente est adaptés aux données GeoJSON fournies dans ``src/assets/points_v4_allveltime.geojson``. Pour utiliser d'autres données GeoJSON, il faudra adapter le code présent dans `App.tsx` pour correspondre à la structure de vos données.
+Il est important de noter que la Preuve de Concept (POC) ici présente est adaptée aux données GeoJSON fournies dans ``src/assets/points_v4_allveltime.geojson``. Pour utiliser d'autres données GeoJSON, il faudra adapter le code présent dans `App.tsx` pour correspondre à la structure de vos données.
