@@ -11,6 +11,7 @@ import { useCallback, useEffect } from "react";
 import type { Feature, Geometry } from "geojson";
 import { useMemo, useState } from "react";
 import { Slider } from "@mui/material";
+import Legend from "./Components/Legend/Legend";
 
 type PropertiesType = {
   velocity: number[];
@@ -88,8 +89,16 @@ function App() {
             layers={[pointLayer]}
             getTooltip={getTooltip}
           >
-            <div style={{ position: "absolute", top: 10, left: 10, zIndex: 10 }}>
-BONJOUR
+            <div style={{ position: "absolute", bottom: 100, right: 50, zIndex: 10 }}>
+              <Legend
+                quantiles={quantiles[sliderIndex]}
+                colorScale={[
+                  [0, 0, 255], // Blue for 0-25%
+                  [0, 255, 0], // Green for 25-50%
+                  [255, 255, 0], // Yellow for 50-75%
+                  [255, 0, 0], // Red for 75-100%
+                ]}
+              />
             </div>
             
               <Slider
